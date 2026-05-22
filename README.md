@@ -61,7 +61,7 @@ Unlike traditional Docker containers, NuaGuardian starts instantly and consumes 
 ### Setup
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/bombman/nua-guardian-repl.git](https://github.com/bombman/nua-guardian-repl.git)
+   git clone https://github.com/bombman/nua-guardian-repl.git
    cd nua-guardian-repl
 2. Install dependencies: pip install wasmtime
 3. Directory structure:
